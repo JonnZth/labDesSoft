@@ -1,1 +1,0 @@
-Trabalho avaliativo da disciplina Laboratório de desenvolvimento de software.
