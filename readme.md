@@ -5,4 +5,4 @@ Repositório do trabalho avaliativo da disciplina Laboratório de Desenvolviment
 ## Autor inicial do repositório: Jonas Maximo Belo Santos
 ## Integrantes do Grupo:
 - Jonas Maximo Belo Santos
-- 
+- Lucas Furtado de Sousa
